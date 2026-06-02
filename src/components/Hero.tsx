@@ -1,31 +1,64 @@
-import Image from 'next/image';
+import Image from "next/image"
 
 export default function Hero() {
   return (
-    <section className="pt-32 pb-20 px-4">
-      <div className="max-w-4xl mx-auto">
-        <div className="flex flex-col lg:flex-row items-center gap-12 mb-8">
-          <div className="flex-shrink-0">
-            <div className="w-48 h-48 rounded-full border-4 border-slate-600 shadow-lg overflow-hidden">
-              <Image
-                src="/foto_perfil.jpeg"
-                alt='Foto de perfil de Vítor Braga'
-                width={192}
-                height={192}
-                className="object-cover"
-              >
+    <section className="px-4 pb-20 pt-32 md:pt-36">
+      <div className="mx-auto grid w-full max-w-6xl gap-10 lg:grid-cols-[1.3fr_1fr] lg:items-center">
+        <div className="animate-reveal space-y-7">
+          <p className="inline-flex rounded-full border border-cyan-200/20 bg-cyan-300/10 px-4 py-1 text-xs uppercase tracking-[0.25em] text-cyan-200">
+            Desenvolvedor Full Stack Web
+          </p>
 
-              </Image>
-            </div>
+          <h2 className="text-3xl font-medium leading-snug text-white sm:text-4xl lg:text-5xl">
+            Desenvolvedor Full Stack
+            <span className="block bg-gradient-to-r from-cyan-300 via-sky-300 to-blue-400 bg-clip-text text-transparent">
+              pronto para acelerar seu produto
+            </span>
+          </h2>
+
+          <p className="max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+            Entrego aplicacoes web ponta a ponta com React, Next.js, TypeScript e Node.js, unindo performance,
+            qualidade de codigo e impacto real no negocio.
+          </p>
+
+          <div className="flex flex-wrap gap-3">
+            <a
+              href="#habilidades"
+              className="rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:brightness-110"
+            >
+              Ver stack
+            </a>
+            <a
+              href="#projetos"
+              className="rounded-full border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:border-cyan-300/60 hover:text-cyan-200"
+            >
+              Ver projetos
+            </a>
           </div>
-          <div className="flex-1 text-center lg:text-left">
-            <p className="text-lg text-slate-300 leading-relaxed text-balance">
-              Sou Desenvolvedor Júnior em constante evolução, formado em Ciência da Computação (UNA Bom Despacho). Tenho experiência prática com React, Next.js e TypeScript, criando interfaces modernas e responsivas, sempre com foco em performance e usabilidade.
-              Atuo também na integração de APIs REST e já trabalhei com implantação de sistemas ERP, o que me trouxe visão de negócio e experiência em alinhar tecnologia às necessidades reais do cliente.
+        </div>
+
+        <div className="animate-float mx-auto w-full max-w-sm">
+          <div className="relative rounded-[2rem] border border-cyan-200/20 bg-slate-900/70 p-4 shadow-[0_30px_80px_rgba(8,47,73,.45)] backdrop-blur-xl">
+            <div className="absolute -right-6 -top-6 h-20 w-20 rounded-full bg-cyan-400/25 blur-2xl" />
+            <div className="absolute -bottom-6 -left-6 h-20 w-20 rounded-full bg-blue-500/25 blur-2xl" />
+
+            <div className="relative overflow-hidden rounded-[1.5rem] border border-white/10">
+              <Image
+                src="/foto_perfil2.png"
+                alt="Foto de perfil de Vitor Braga"
+                width={480}
+                height={560}
+                priority
+                className="h-[420px] w-full object-cover"
+              />
+            </div>
+
+            <p className="mt-4 text-center text-xs uppercase tracking-[0.18em] text-cyan-200/80">
+              Disponivel para oportunidades em desenvolvimento web
             </p>
           </div>
         </div>
       </div>
     </section>
-  );
+  )
 }
